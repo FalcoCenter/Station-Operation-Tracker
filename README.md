@@ -1,10 +1,10 @@
-# AquaOps
+Station-Operation-Tracker
 
-**Falco Water Station Management**
+Falco Water Station Management
 
-AquaOps is a lightweight Arabic, RTL web dashboard for recording water-station operation and stoppage events, reviewing daily and monthly runtime, and tracking compensation balances.
+Station-Operation-Tracker is a lightweight Arabic, RTL web dashboard for recording water-station operation and stoppage events, reviewing daily and monthly runtime, and tracking compensation balances.
 
-## Features
+Features
 
 - Record station start and stop events with date and time.
 - Select the daily operating schedule (winter or summer).
@@ -13,14 +13,14 @@ AquaOps is a lightweight Arabic, RTL web dashboard for recording water-station o
 - Search the event archive by station, operator, month, and day.
 - Connect to Google Sheets through a Google Apps Script web app.
 
-## Brand
+Brand
 
-- Product: **AquaOps**
-- Brand: **Falco**
-- Descriptor: **Falco Water Station Management**
+- Product: Station-Operation-Tracker
+- Brand: Falco
+- Descriptor: Falco Water Station Management
 
-## Deployment
+Deployment
 
 The frontend is a static site intended for GitHub Pages. The event API is provided by the configured Google Apps Script web app.
 
-> Keep API credentials and any deletion PINs out of the public frontend repository.
+«Keep API credentials and any deletion PINs out of the public frontend repository.»
